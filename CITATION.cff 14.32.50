@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: "If you use these notebooks, please cite them as below."
+title: "Introduction to Quantum Computing with Qiskit 2.x"
+type: software
+authors:
+  - family-names: "Laskar"
+    given-names: "Mostafizur Rahaman"
+    affiliation: "KTH Royal Institute of Technology"
+    website: "https://rahaman1.in/"
+version: 1.0.0
+date-released: 2026-12-18
+repository-code: "https://github.com/rahaman-quantum/qiskit_codes"
+# license: Apache-2.0
+abstract: >-
+  A self-contained Jupyter notebook that introduces quantum computing with
+  Qiskit 2.x: qubits and gates, quantum subroutines (interference, phase
+  kickback, Bell states, data encoding, swap test, Hadamard test),
+  algorithms and protocols (CHSH, GHZ, Deutsch-Jozsa, Bernstein-Vazirani,
+  teleportation, superdense coding, Grover search, noise), and circuit
+  synthesis and cost. All examples run on a local simulator.
+keywords:
+  - quantum computing
+  - Qiskit
+  - quantum circuits
+  - Bloch sphere
+  - swap test
+  - Hadamard test
+  - data encoding
+  - education
+references:
+  - type: article
+    title: "Quantum computing with Qiskit"
+    authors:
+      - family-names: Javadi-Abhari
+        given-names: Ali
+      - family-names: Treinish
+        given-names: Matthew
+      - family-names: Krsulich
+        given-names: Kevin
+      - family-names: Wood
+        given-names: Christopher J.
+      - family-names: Lishman
+        given-names: Jake
+      - family-names: Gacon
+        given-names: Julien
+      - family-names: Martiel
+        given-names: Simon
+      - family-names: Nation
+        given-names: Paul D.
+      - family-names: Bishop
+        given-names: Lev S.
+      - family-names: Cross
+        given-names: Andrew W.
+      - family-names: Johnson
+        given-names: Blake R.
+      - family-names: Gambetta
+        given-names: Jay M.
+    year: 2024
+    identifiers:
+      - type: doi
+        value: 10.48550/arXiv.2405.08810
+    url: "https://arxiv.org/abs/2405.08810"
