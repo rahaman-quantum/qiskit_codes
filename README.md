@@ -46,11 +46,11 @@ Please cite this repository and Qiskit separately, as they are different works. 
 
 If you use this notebook or its code in an article, please cite:
 
-> M. Rahaman, "Introduction to Quantum Computing with Qiskit 2.x," version 1.0.0, 2026. https://github.com/rahaman-quantum/qiskit_codes
+> M. R. Laskar, "Introduction to Quantum Computing with Qiskit 2.x," version 1.0.0, 2026. https://github.com/rahaman-quantum/qiskit_codes
 
 ```bibtex
-@misc{rahaman2026qiskitintro,
-  author       = {Rahaman, Mostafizur},
+@misc{laskar2026qiskitintro,
+  author       = {Laskar, Mostafizur Rahaman},
   title        = {Introduction to Quantum Computing with {Qiskit} 2.x},
   year         = {2026},
   version      = {1.0.0},
@@ -82,15 +82,12 @@ If your work uses Qiskit, please also cite the [official Qiskit reference](https
 
 ## References
 
-## References
-
 Books by the author:
 
-1. M. R. Laskar and R. Goel, *Ket Zero and Ket One: A Beginner's Guide to Quantum Computing*, Goyal Publishers, 2025. ISBN 978-93-6364-045-0. [Publisher](https://goyalpublisher.com/products/ket-zero-and-ket-one) · [Google Scholar](https://scholar.google.com/scholar?cluster=3357176314745360721&hl=en&oi=scholarr)
+1. M. R. Laskar and R. Goel, *Ket Zero and Ket One: A Beginner's Guide to Quantum Computing*, Goyal Publishers, 2025. ISBN 978-93-6364-045-0. [Publisher](https://goyalpublisher.com/products/ket-zero-and-ket-one)
 2. M. R. Laskar, *Quantum Machine Learning: Theory, Models and Practice*, self-published lecture notes, 2026. [Amazon](https://www.amazon.com/dp/B0HVFXCM6K) · [Google Scholar](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_ZZbn1MAAAAJ&sortby=pubdate&citation_for_view=_ZZbn1MAAAAJ:maZDTaKrznsC)
 
-***The full list of references is at the end of the .ipynb notebook.***
-
+The full list of references is at the end of the notebook.
 
 ## Author
 
